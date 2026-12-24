@@ -159,7 +159,7 @@ for cadence, python in panels:
     dots.append((np.random.normal(2, 0.04, N), python))
 ```
 
-- **Distributions.** Each box is 500 draws of `np.random.normal(mean, sd)` with the round constants above, in the figure's units, except the "Cadence MC" ISI box of row (e), which is `np.random.lognormal(ln 1.9, 0.4)` (that box is visibly skewed in the figure).
+- **Distributions.** Each box is 500 draws of `np.random.normal(mean, sd)` with the means and SDs above, in the figure's units, except the "Cadence MC" ISI box of row (e), which is `np.random.lognormal(ln 1.9, 0.4)` (that box is visibly skewed in the figure).
 - **Order.** One seed, one pass: in each row the "Cadence MC" boxes, then the "Python" boxes, rows (a) to (e), draws 0-23,999 with no gap. The dots' horizontal positions are the next 24,000 draws (`normal(1 or 2, 0.04)`), so data and plot came from one run.
 - **Same constants.** In 15 of 24 panels both boxes use the same mean and SD. The other nine: the five ISI panels, Schmitt LIF gleak, Hodgkin–Huxley gating capacitance, Axon Hillock Cmem and Cfb.
 - **ISI.** The "ISI Changes" boxes, described as the resulting spike-timing variation, are drawn directly as normal (once lognormal) numbers, not computed from the sampled parameters.
