@@ -331,6 +331,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and difference for every dot (y and x) |
 | `checks.py` | observations 1-6 |
 | `make_overlays.py` | draws `overlays/figure_S7_overlay.png` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `overlays/figure_S7_overlay.png` | the published figure beside the same figure with the generated values marked |
 | `requirements.txt` | Python packages |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
@@ -341,7 +342,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs sources/Data_Sheet_1.pdf
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 

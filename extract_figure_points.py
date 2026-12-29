@@ -20,6 +20,10 @@ import re
 import fitz  # PyMuPDF
 import numpy as np
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 PDF = "sources/Data_Sheet_1.pdf"
 PAGE = 7  # 1-based
 

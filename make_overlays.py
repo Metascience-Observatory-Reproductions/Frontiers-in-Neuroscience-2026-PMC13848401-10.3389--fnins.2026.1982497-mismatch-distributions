@@ -23,6 +23,10 @@ from matplotlib.lines import Line2D  # noqa: E402
 
 from replay import ROWS, TOL_PT  # noqa: E402  (the generating constants, for the labels)
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 PDF = HERE / "sources" / "Data_Sheet_1.pdf"
 OUT = HERE / "overlays"
